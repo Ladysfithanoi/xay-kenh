@@ -1,6 +1,6 @@
 # Xây kênh · Ladysfit
 
-Web app cho chương trình xây kênh 15/12/2026 – 31/01/2027 của đội làm video:
+Web app cho chương trình xây kênh 22/12/2026 – 30/01/2027 (40 ngày) của đội làm video:
 - **Thành viên:** nộp link video, điểm danh họp, xem XP, chuỗi lửa, vé chặng, bảng xếp hạng và hũ thưởng.
 - **Admin:** duyệt video, mở họp và chiếu mã, cấp tài khoản, sửa toàn bộ luật chơi (chặng, mục tiêu, điểm, cấp bậc, hũ thưởng, khung giờ, cách xác minh) mà không cần sửa code.
 
